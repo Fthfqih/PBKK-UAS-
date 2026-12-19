@@ -7,3 +7,27 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+@layer base {
+    html {
+        -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+        text-rendering: optimizeLegibility;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--color-teal-500);
+        outline-offset: 2px;
+    }
+
+    ::selection {
+        background-color: var(--color-teal-200);
+        color: var(--color-slate-950);
+    }
+
+    table {
+        font-variant-numeric: tabular-nums;
+    }
+}
